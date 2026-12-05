@@ -61,14 +61,14 @@ img,svg,canvas{max-width:100%}
 .grid-side>*,.grid-2>*,.cols>*{min-width:0}
 input[type=date].input{-webkit-appearance:none;appearance:none;min-height:38px}
 @media(max-width:640px){
-.table.stack thead{display:none}
-.table.stack,.table.stack tbody,.table.stack tr,.table.stack td{display:block;width:100%}
-.table.stack tr{padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border)}
-.table.stack tr:last-child{border-bottom:0}
-.table.stack td{border:0;padding:4px 0;min-width:0!important;display:flex;justify-content:space-between;gap:var(--s-3);align-items:flex-start}
-.table.stack td[data-label]::before{content:attr(data-label);color:var(--faint);font-size:var(--t-xs);flex:none;max-width:45%;padding-top:2px}
-.table.stack td.lead-cell{display:block;padding-bottom:var(--s-2)}
-.table.stack td.blockcell{display:block}.table.stack td.blockcell::before{display:block;margin-bottom:2px}
+.table.rtable thead{display:none}
+.table.rtable,.table.rtable tbody,.table.rtable tr,.table.rtable td{display:block;width:100%}
+.table.rtable tr{padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--border)}
+.table.rtable tr:last-child{border-bottom:0}
+.table.rtable td{border:0;padding:4px 0;min-width:0!important;display:flex;justify-content:space-between;gap:var(--s-3);align-items:flex-start}
+.table.rtable td[data-label]::before{content:attr(data-label);color:var(--faint);font-size:var(--t-xs);flex:none;max-width:45%;padding-top:2px}
+.table.rtable td.lead-cell{display:block;padding-bottom:var(--s-2)}
+.table.rtable td.blockcell{display:block}.table.rtable td.blockcell::before{display:block;margin-bottom:2px}
 }
 </style><script>(function(){var k='ck-theme',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light';
 window.toggleTheme=function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;localStorage.setItem(k,n)};})();</script>
@@ -153,9 +153,9 @@ code{background:var(--surface-2);border:1px solid var(--border);padding:1px 5px;
  <div class="runs reveal reveal-2" id="runs" style="scroll-margin-top:120px"></div>
  <h2 class="sec" id="matrix-s"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M3 9h18" /><path d="M3 15h18" /><path d="M9 3v18" /><path d="M15 3v18" /></svg>Every ticket, every run</h2>
  <div class="legend" id="legend"></div>
- <div class="card"><div class="table-wrap"><table class="table stack" id="matrix"></table></div></div>
+ <div class="card"><div class="table-wrap"><table class="table rtable" id="matrix"></table></div></div>
  <h2 class="sec" id="diag-s"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2" /><path d="M5 2v2" /><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" /><path d="M8 15a6 6 0 0 0 12 0v-3" /><circle cx="20" cy="10" r="2" /></svg>Diagnosis of the baseline</h2>
- <div class="card"><div class="table-wrap"><table class="table stack" id="diag"></table></div></div>
+ <div class="card"><div class="table-wrap"><table class="table rtable" id="diag"></table></div></div>
  <h2 class="sec" id="traces-s"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5h13" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="M3 10a2 2 0 0 0 2 2h3" /><path d="M3 5v12a2 2 0 0 0 2 2h3" /></svg>Step-by-step trace</h2>
  <p class="sec-sub">Open a ticket to see the customer's message and every tool call in each run. Calls stopped by a code check are marked in blue.</p>
  <div class="card" id="traces"><div style="padding:var(--s-5)"><div class="skel" style="height:18px;width:60%;margin-bottom:12px"></div><div class="skel" style="height:18px;width:40%"></div></div></div>
